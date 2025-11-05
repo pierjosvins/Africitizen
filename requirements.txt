@@ -1,6 +1,14 @@
 jupyterlab
 numpy
 pandas
+
+# DataViz
 matplotlib
 seaborn
 plotly
+
+# Web Scraping
+requests
+beautifulsoup4
+helium
+openpyxl
